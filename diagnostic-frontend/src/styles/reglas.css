@@ -1,0 +1,127 @@
+.reglas-container {
+  padding: 20px;
+  margin: auto;
+}
+
+/* Encabezado */
+.reglas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.titulo-reglas {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Botón crear */
+.btn-nuevo-regla {
+  background: #1e88e5;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-nuevo-regla:hover {
+  background: #166fbe;
+}
+
+/* Scroll */
+.reglas-scroll {
+  max-height: 80vh;        /* 🔥 altura máxima */
+  overflow-y: auto;        /* 🔥 scroll vertical */
+  padding-right: 5px;
+}
+
+/* Grid de 2 columnas */
+.reglas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 🔥 2 columnas */
+  gap: 15px;
+}
+
+/* Opcional: ocultar scroll feo en Chrome */
+.reglas-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.reglas-scroll::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.regla-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  margin-bottom: 15px;
+  transition: 0.2s ease;
+}
+
+.regla-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+.regla-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;   /* 🔥 2 columnas */
+  gap: 15px;
+}
+
+.regla-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #444;
+  margin-bottom: 4px;
+}
+
+.regla-text {
+  font-size: 14px;
+  color: #333;
+  background: #f7f7f7;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.regla-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Botón Editar */
+.btn-editar {
+  background: #007bff;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-editar:hover {
+  background: #0067d6;
+}
+
+/* Botón Eliminar */
+.btn-eliminar {
+  background: #e63946;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-eliminar:hover {
+  background: #c72834;
+}

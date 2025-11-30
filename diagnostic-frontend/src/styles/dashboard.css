@@ -1,0 +1,177 @@
+/* CONTENEDOR PRINCIPAL */
+.dashboard-container {
+  display: flex;
+  height: 98vh;
+}
+
+.dashboard-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* PÁGINA */
+.dashboard-page {
+  padding: 10px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* TÍTULOS */
+.dashboard-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #1f2937;
+}
+
+.dashboard-subtitle {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* GRID */
+.symptoms-grid {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  max-height: 450px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+/* CARD DE SÍNTOMA */
+.symptom-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.symptom-card:hover {
+  border-color: #2563eb;
+  box-shadow: 0 2px 6px rgba(37,99,235,0.15);
+}
+
+/* BOTÓN */
+.diagnostico-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.diagnostico-btn:hover {
+  background: #1d4ed8;
+}
+
+.diagnostico-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* RESULTADO PREMIUM CARD */
+.resultado-card {
+  margin-top: 25px;
+  padding: 25px;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+
+  position: relative;
+  animation: fadeInUp 0.4s ease;
+}
+
+/* Borde exterior brillante */
+.resultado-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  padding: 2px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6, #93c5fd);
+  -webkit-mask: 
+      linear-gradient(#fff 0 0) content-box, 
+      linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Icono de encabezado */
+.resultado-card h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1e3a8a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.resultado-card h2::before {
+  content: "💡";
+  font-size: 26px;
+}
+
+/* Texto interno */
+.resultado-card p {
+  font-size: 15px;
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+.resultado-card strong {
+  color: #1f2937;
+}
+
+/* Botón limpiar síntomas */
+.limpiar-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.limpiar-btn:hover {
+  background: #b91c1c;
+  transform: scale(1.02);
+}
+
+/* Animación */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
